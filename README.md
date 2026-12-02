@@ -1,6 +1,6 @@
 # US case law: The trial and other courts of Indiana
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the trial and other courts of Indiana, United States, which global-law reads at `united-states/indiana-other-courts/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the trial and other courts of Indiana, United States, which global-law reads at `united-states/indiana/other-courts/caselaw/`.
 
 Every published opinion of the trial and other courts of Indiana in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 777 decisions from 1820-03-01 to the end of the source (N.E.2d, N.E.3d, Wilson, Wheel. Cr. Cas.).
